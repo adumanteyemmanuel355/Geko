@@ -1,0 +1,21 @@
+The main objectives of the UNI-CONNECT web app:
+this system should be able to allow students to create their profiles,
+find students using the index number or phone number.
+the system should be made in a way for easy communication between students.
+
+
+important features to take note:
+full name
+student index(id)
+phone number
+gender
+programme
+level
+profile picture
+username and password
+
+NB: an admin should be able to view registered students, verify their accounts,
+remove fake accounts(not students).
+accurate database should be collected for the system .
+we have to design the system for it to function more efficiently.this can be attached to CVs 
+and would play a pivotal role in getting you employed.
